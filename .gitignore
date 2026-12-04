@@ -1,0 +1,29 @@
+# 本地 Python 环境与缓存
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 编译产物
+build/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# 系统文件与本地配置
+.DS_Store
+._*
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# 原始模型归档，保留 model 中可直接使用的模型
+/机械臂.zip
